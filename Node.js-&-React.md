@@ -16,3 +16,5 @@ Using the online Installer will work fine, no need for a Version Manager.
 
 
 ## How to Run
+Download/Clone Repo, open with Editor and type the following into terminal/console:
+`npm run dev`
