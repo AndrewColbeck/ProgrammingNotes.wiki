@@ -24,6 +24,21 @@ Command | Description|
 `git commit --amend` | Adds new files/changes to the previous commit
 `git touch .gitignore`| Creates a local .gitignore file in the directory
 
+## Working with branches
+Command | Description|
+|:-------|-----------|
+`git branch`|Show all branches (highlighting the current branch working on)
+`git checkout` *branchname* | Switches to a different branch
+`git log`|Show commit history for this branch
+`git cherry-pick` *first 8 digits of commit hashcode*| Brings in the other branch's commit into this one
+`git reset --soft` *first 8 digits of commit hashcode*| Resets branch back to the hash's commit, but keeps changes in the staging directory
+`git reset` *first 8 digits of commit hashcode*| Resets branch back to the hash's commit, but leaves changes in the working directory (changes have to be added with `git add -a`)
+`git reset --hard` *first 8 digits of commit hashcode* | All changes are deleted, local repo is reverted back to the specified commit
+`git clean -df`| Removes all new 'Directories' and 'Files' from local repo (so that it matches the hard resetted commit)
+`git reflog`| Show all commit history.  To bring a deleted/lost branch back: `git checkout` *hashcode*, then `git branch backup` to save it.
+`git revert` *first 8 digits of commit hashcode*|Reverts back to that commit, doesn't delete the commit history.
+`git diff` *hashcode1* *hascode2*|Shows differences between the secified commits
+
 ## Nano Editor Commands
 Command | Description|
 |:-------|-----------|
