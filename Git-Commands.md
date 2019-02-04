@@ -1,6 +1,6 @@
 ## Adding an existing project to a Github Repo
 Command | Description|
-|:-------|-----------|
+|:-------|:-----------|
 `git init`|Initialise the Folder as a Github Repo|
 `git add .`|Stage All Files ready for commit|
 `git commit -m "First commit"`|Commit the staged files ready for pushing to remote branch|
@@ -11,7 +11,7 @@ Command | Description|
 
 ## Working locally
 Command | Description|
-|:-------|-----------|
+|:-------|:-----------|
 `git clone` *remote repo URL* | Create a local copy of a Repo
 `git status`|Show which locally stored files have changed since last commit 
 `git diff`|Show the actual lines of code per file that are different from the remote
@@ -26,7 +26,7 @@ Command | Description|
 
 ## Working with branches
 Command | Description|
-|:-------|-----------|
+|:-------|:-----------|
 `git branch`|Show all branches (highlighting the current branch working on)
 `git checkout` *branchname* | Switches to a different branch
 `git log`|Show commit history for this branch
@@ -41,7 +41,7 @@ Command | Description|
 
 ## Nano Editor Commands
 Command | Description|
-|:-------|-----------|
+|:-------|:-----------|
 <kbd>Esc</kbd> | Exit Edit Mode
 `:wq` | 'Write' changes, and 'Quit'
 
