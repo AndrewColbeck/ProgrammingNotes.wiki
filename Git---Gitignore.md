@@ -1,5 +1,5 @@
-## Resources for Patterns and OS recommended exclusions
-https://www.gitignore.io/
+## Patterns and OS recommended exclusions
+https://www.gitignore.io/<br>
 https://help.github.com/articles/ignoring-files/
 <br><br>
 
