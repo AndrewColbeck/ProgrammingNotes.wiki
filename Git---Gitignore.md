@@ -10,7 +10,7 @@ This will tell Git to add .gitignore_global as the global gitignore file in your
 <br>
 
 #### Add to global gitignore file
-Use ctrl + y to save and exit<br>
+Use <kbd>⌃O</kbd>Write Out to save changes, hit <kbd>Enter</kbd>to save changes to the highlighted file path name (as long as it matches).<br>
 `sudo nano ~/.gitignore_global`
 <br><br><br>
 
