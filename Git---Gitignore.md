@@ -1,8 +1,8 @@
 # Create a gitignore File in a Repo
 The .gitignore file must be placed in the (hidden) .git directory.  To access this, enable viewing hidden files or open with terminal:<br>
 `ls -1d .git*`<br>
-`.git`<br>
-`.gitignore`<br>
+`cd .git`<br>
+`touch .gitignore && open .gitignore`<br>
 
 ### Patterns and OS recommended exclusions
 https://www.gitignore.io/<br>
