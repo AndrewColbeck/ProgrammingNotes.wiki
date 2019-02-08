@@ -1,4 +1,4 @@
-
-###### Create new Project
-`create-react-app` *App-Name*<br>
-
+|Action|Command
+|:-------|:--------|
+Create new Project |`create-react-app APP-NAME`
+Install npm package and save in app | `npm install --save PACKAGE-NAME`
