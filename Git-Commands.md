@@ -23,6 +23,8 @@ Command | Description|
 `git commit --amend -m` *"Updated Message"* | Amends the previous commit message, and adds any new files/changes
 `git commit --amend` | Adds new files/changes to the previous commit
 `git touch .gitignore`| Creates a local .gitignore file in the directory
+`git stash`| Temporarily store current changes on a Stack
+`git stash pop`| Pop the stashed changes into the working directory (after stashing)
 
 ## Working with branches
 Command | Description|
@@ -39,9 +41,11 @@ Command | Description|
 `git revert` *first 8 digits of commit hashcode*|Reverts back to that commit, doesn't delete the commit history.
 `git diff` *hashcode1* *hascode2*|Shows differences between the secified commits
 
-## Nano Editor Commands
+## VI Editor Commands
 Command | Description|
 |:-------|:-----------|
+<kbd>I</kbd> | Enter INSERT TEXT Mode
 <kbd>Esc</kbd> | Exit Edit Mode
 `:wq` | 'Write' changes, and 'Quit'
+`:q!` | 'Quit' the Document without (!)saving
 
