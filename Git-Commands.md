@@ -25,6 +25,12 @@ Command | Description|
 `git touch .gitignore`| Creates a local .gitignore file in the directory
 `git stash`| Temporarily store current changes on a Stack
 `git stash pop`| Pop the stashed changes into the working directory (after stashing)
+`git rm -r --cached file.txt` | Remove a File from being tracked
+`git rm -r --cached bin/` | Remove a Folder from being tracked
+`git rm -r --cached .` | Remove all files from being tracked
+`mv [file name] ~/.Trash` | Move a file to the trash
+`rm file.txt` | Delete a File (permanently deleted, this file will NOT be in the recycling bin)
+`rmdir folder/` | Delete a Folder (permanently deleted, this file will NOT be in the recycling bin)
 
 ## Working with branches
 Command | Description|
