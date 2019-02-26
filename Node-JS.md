@@ -16,10 +16,11 @@
 |`npm init` OR `npm init --yes`| Creates Package.json file, add name/version/details or skip with second command|
 
 <br><br>
-# Installing a Package
+# Installing Packages
 | Command | Action |
 |---------|--------|
 |`npm i PACKAGENAME` | Installs Package (no need for --save if using latest npm ver.) |
+|`npm i` | Install all dependencies (found in Package.JSON file) |
 
 ## Installation
 ### For Mac
