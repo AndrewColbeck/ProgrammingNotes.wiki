@@ -1,4 +1,24 @@
-# Node.js & React
+# Node.js
+## Updating Node and NPM to latest versions
+| Command | Action |
+|---------|--------|
+|`npm install npm@latest -g`| Installs latest stable version of npm|
+|`nvm install node --latest-npm --reinstall-packages-from=node`| Installs latest stable version of node and all previous packages|
+
+## Creating a Node Application
+| Command | Action |
+|---------|--------|
+|`npm -v` | Check version of npm, make sure same for all collaborators |
+|`node -v` | Check version of Node |
+|`sudo npm i -g npm@5.5.1` | Install a specific version of Node if required (i = install, -g = global) |
+|`mkdir APP-NAME` | make the directory |
+|`touch .gitignore` | Add gitignore file, populate file |
+|`npm init` OR `npm init --yes`| Creates Package.json file, add name/version/details or skip with second command|
+
+## Installing a Package
+| Command | Action |
+|---------|--------|
+|`npm i PACKAGENAME` | Installs Package |
 
 ## Installation
 ### For Mac
