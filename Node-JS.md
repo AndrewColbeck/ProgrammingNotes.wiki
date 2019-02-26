@@ -21,7 +21,7 @@
 |---------|--------|
 |`npm i PACKAGENAME` | Installs Package (no need for --save if using latest npm ver.) |
 |`npm i` | Install all dependencies (found in Package.JSON file) |
-|`npm list`| Show Versions of Packages that are currently installed |
+|`npm list --depth=0`| Show Versions of Packages that are currently installed (take off --depth for full dependencies) |
 
 ## Installation
 ### For Mac
