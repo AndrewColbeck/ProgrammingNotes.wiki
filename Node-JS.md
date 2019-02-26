@@ -1,11 +1,11 @@
-# Node.js
-## Updating Node and NPM to latest versions
-| Command | Action |
-|---------|--------|
-|`npm install npm@latest -g`| Installs latest stable version of npm|
-|`nvm install node --latest-npm --reinstall-packages-from=node`| Installs latest stable version of node and all previous packages|
+# Updating Node and NPM to latest versions
+| Command | Action | Source |
+|---------|--------|--------|
+|`npm install npm@latest -g`| Installs latest stable version of npm| [src](https://www.abeautifulsite.net/how-to-upgrade-or-downgrade-nodejs-using-npm)
+|`nvm install node --latest-npm --reinstall-packages-from=node`| Installs latest stable version of node and all previous packages| [src](https://github.com/creationix/nvm/issues/1706) |
 
-## Creating a Node Application
+<br><br>
+# Creating a Node Application
 | Command | Action |
 |---------|--------|
 |`npm -v` | Check version of npm, make sure same for all collaborators |
@@ -15,10 +15,11 @@
 |`touch .gitignore` | Add gitignore file, populate file |
 |`npm init` OR `npm init --yes`| Creates Package.json file, add name/version/details or skip with second command|
 
-## Installing a Package
+<br><br>
+# Installing a Package
 | Command | Action |
 |---------|--------|
-|`npm i PACKAGENAME` | Installs Package |
+|`npm i PACKAGENAME` | Installs Package (no need for --save if using latest npm ver.) |
 
 ## Installation
 ### For Mac
