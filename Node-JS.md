@@ -3,8 +3,8 @@
 |---------|--------|--------|
 |`npm view node versions` | Shows all latest node versions
 |`node -v` | Shows the current version of node being used
-|`npm install npm@latest -g`| Installs latest stable version of npm| [src](https://www.abeautifulsite.net/how-to-upgrade-or-downgrade-nodejs-using-npm)
-|`nvm install node --latest-npm --reinstall-packages-from=node`| Installs latest stable version of node and all previous packages| [src](https://github.com/creationix/nvm/issues/1706) |
+|`sudo npm install npm@latest -g`| Installs latest stable version of npm| [src](https://www.abeautifulsite.net/how-to-upgrade-or-downgrade-nodejs-using-npm)
+|`sudo nvm install node --latest-npm --reinstall-packages-from=node`| Installs latest stable version of node and all previous packages| [src](https://github.com/creationix/nvm/issues/1706) |
 
 <br><br>
 # Creating a Node Application
@@ -24,31 +24,46 @@
 |`npm i` | Install all dependencies (found in Package.JSON file) |
 |`npm i PACKAGENAME` | Installs Package (no need for --save if using latest npm ver.) |
 |`npm i PACKAGENAME@1.1.1` | Installs a specific version of a package |
-|`npm list --depth=0`| Show Versions of Packages that are currently installed (take off --depth for full dependencies) |
+|`npm list --depth=0`| Show Versions of Packages that are currently installed (take off --depth for full dependencies)
+|`npm un PACKAGENAME | Uninstalls the specified Package
+
+
+
+<br><br>
+# Installing Development ONLY Dependencies
+| Command | Action |
+|---------|--------|
+|`sudo npm i jshint --save-dev`| Installs a Java Syntax checking Tool
 
 <br><br>
 # Updating Package Versions
 | Command | Action |
 |---------|--------|
-|`npm outdated`| Checks all packages and shows latest versions vs installed versions|
+|`npm outdated`| Checks all packages within project and shows latest versions vs installed versions|
+|`npm -g outdated`| Checks all global packages
 |`npm view PACKAGENAME versions` | Shows all available versions of a package |
 |`npm update`| Updates to 'Wanted' versions that correspond to ~ or ^ (non-breaking versions) |
 |`npm-check-updates` | Uses a module to show all available updates
 |`ncu -u`| WARNING!  Updates to the latest versions of packages and may break code
 
 
+
+
+
 <br><br>
 # Installing Node and NPM
 ## For Mac
-| Command | Action |
-|---------|--------|
-| `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.32.1/install.sh`<code>&#124;</code>`bash` | Installs the Node Version Manager (nvm) version of Node.js, so that you can roll back if required when working on older projects.
+| Command | Action | Source |
+|---------|--------|--------|
+| `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.32.1/install.sh`<code>&#124;</code>`bash` | Installs the Node Version Manager (nvm) version of Node.js, so that you can roll back if required when working on older projects. | [src](https://www.sitepoint.com/quick-tip-multiple-versions-node-nvm/)
 |`nvm --version`| Display all node versions
 |`nvm i 7.2.0` | This would install node version 7.2.0
-|`sudo npm i -g npm-check-updates`| Installs a package checking module for node packages
+|`sudo npm i -g npm-check-updates`| Installs a module that is used to check for Wanted/Latest package versions
 
-## For Windows
-Using the online Installer will work fine, no need for a Version Manager.
+
+
+
+
 
 <br><br>
 # How to Run
