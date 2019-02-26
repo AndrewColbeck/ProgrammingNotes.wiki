@@ -21,3 +21,44 @@ Download/Clone Repo, open with Editor and type the following into terminal/conso
 
 Install all required packages with the following command:
 `npm install`
+
+## Patterns
+Include a built-in MODULE from Node (see http://nodejs.org and click API documentation for avail. modules)<br>
+`const fs = require('fs'); // FILE SYSTEM`
+
+Include a CUSTOM MODULE / CLASS / FUNCTION<br>
+`const Logger = require('./logger');`<br>
+`const logger = new Logger(); // Initialises to a new Obj`
+
+Example Function<br>
+`function sayHello(name){`<br>
+&ensp;&ensp;`console.log('Hello ' + name);`<br>
+`}`
+
+Example function call<br>
+`sayHello('Andrew');`
+
+Show a module's contents in Console<br>
+`console.log(logger);`
+
+Store function call results into variables<br>
+`var pathObj = path.parse(__filename);`<br>
+`var totalMemory = os.totalmem();`<br>
+`var freeMemory = os.freemem();`<br>
+
+Concatinate a string with a variable and print to console
+`console.log('Total Memory =' + totalMemory);`<br>
+
+The V8 Engine inside Node contains a lot of the Template Strings from ES6 / ES2015: ECMAScript 6 <br>
+Example of a Template string which doesn't require concatination<br>
+``console.log(`Free Memory: ${freeMemory}`);``
+
+SYNCHRONOUSLY copy entire Folder contents into Files constant<br>
+`const files = fs.readdirSync('./');`<br>
+`console.log(files);`
+
+ASYNCHRONOUSLY copy the entire Folder contents into Files constant<br>
+`fs.readdir('./', function(err, files){`<br>
+&ensp;&ensp;`if (err) console.log('Error', err);`<br>
+&ensp;&ensp;`else console.log('Result', files);`<br>
+`});`
