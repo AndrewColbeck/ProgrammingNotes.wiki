@@ -53,8 +53,8 @@
 <br><br>
 # Installing Node and NPM
 ## For Mac
-| Command | Action | Source |
-|---------|--------|--------|
+| Command | Action |Src|
+|---------|--------|---|
 | `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.32.1/install.sh`<code>&#124;</code>`bash` | Installs the Node Version Manager (nvm) version of Node.js, so that you can roll back if required when working on older projects. | [src](https://www.sitepoint.com/quick-tip-multiple-versions-node-nvm/)
 |`nvm --version`| Display all node versions
 |`nvm i 7.2.0` | This would install node version 7.2.0
