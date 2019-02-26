@@ -1,6 +1,8 @@
 # Updating Node and NPM to latest versions
 | Command | Action | Source |
 |---------|--------|--------|
+|`npm view node versions` | Shows all latest node versions
+|`node -v` | Shows the current version of node being used
 |`npm install npm@latest -g`| Installs latest stable version of npm| [src](https://www.abeautifulsite.net/how-to-upgrade-or-downgrade-nodejs-using-npm)
 |`nvm install node --latest-npm --reinstall-packages-from=node`| Installs latest stable version of node and all previous packages| [src](https://github.com/creationix/nvm/issues/1706) |
 
