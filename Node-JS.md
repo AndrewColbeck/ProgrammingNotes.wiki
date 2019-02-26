@@ -21,33 +21,44 @@
 # Installing Packages and Dependencies
 | Command | Action |
 |---------|--------|
-|`npm i PACKAGENAME` | Installs Package (no need for --save if using latest npm ver.) |
 |`npm i` | Install all dependencies (found in Package.JSON file) |
+|`npm i PACKAGENAME` | Installs Package (no need for --save if using latest npm ver.) |
+|`npm i PACKAGENAME@1.1.1` | Installs a specific version of a package |
 |`npm list --depth=0`| Show Versions of Packages that are currently installed (take off --depth for full dependencies) |
 
-## Installation
-### For Mac
-Install the Node Version Manager (nvm) version of Node.js, so that you can roll back if required when working on older projects.  Type the following into terminal:<br>
-`curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.32.1/install.sh | bash`
+<br><br>
+# Updating Package Versions
+| Command | Action |
+|---------|--------|
+|`npm outdated`| Checks all packages and shows latest versions vs installed versions|
+|`npm view PACKAGENAME versions` | Shows all available versions of a package |
+|`npm update`| Updates to 'Wanted' versions that correspond to ~ or ^ (non-breaking versions) |
+|`npm-check-updates` | Uses a module to show all available updates
+|`ncu -u`| WARNING!  Updates to the latest versions of packages and may break code
 
-Next, typing the following will produce a list of Node versions, and verify that Node has been installed:<br>
-`nvm --version`<br>
 
-Finally, install Node by typing the following, and replacing the version number with the latest version of Node:<br>
-`nvm install 7.2.0`
+<br><br>
+# Installing Node and NPM
+## For Mac
+| Command | Action |
+|---------|--------|
+| `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.32.1/install.sh`<code>&#124;</code>`bash` | Installs the Node Version Manager (nvm) version of Node.js, so that you can roll back if required when working on older projects.
+|`nvm --version`| Display all node versions
+|`nvm i 7.2.0` | This would install node version 7.2.0
+|`sudo npm i -g npm-check-updates`| Installs a package checking module for node packages
 
-### For Windows
+## For Windows
 Using the online Installer will work fine, no need for a Version Manager.
 
-
-## How to Run
+<br><br>
+# How to Run
 Download/Clone Repo, open with Editor and type the following into terminal/console:
 `npm run dev`
 
 Install all required packages with the following command:
 `npm install`
 
-## Patterns
+# Patterns
 Include a built-in MODULE from Node (see http://nodejs.org and click API documentation for avail. modules)<br>
 `const fs = require('fs'); // FILE SYSTEM`
 
