@@ -6,6 +6,12 @@
 |`sudo npm install npm@latest -g`| Installs latest stable version of npm| [src](https://www.abeautifulsite.net/how-to-upgrade-or-downgrade-nodejs-using-npm)
 |`sudo nvm install node --latest-npm --reinstall-packages-from=node`| Installs latest stable version of node and all previous packages| [src](https://github.com/creationix/nvm/issues/1706) |
 
+# Change Version of Node currently in use
+| Command | Action | Source |
+|---------|--------|--------|
+|`nvm i 10.15.1`| Installs Node version 10.15.1
+|`nvm use 10.15.1`| Changes version of Node that is currently in use to 10.15.1
+
 <br><br>
 # Creating a Node Application
 | Command | Action |
@@ -30,10 +36,11 @@
 
 
 <br><br>
-# Installing Development ONLY Dependencies
+# Development Tools
 | Command | Action |
 |---------|--------|
 |`sudo npm i jshint --save-dev`| Installs a Java Syntax checking Tool
+|`sudo npm i -g nodemon | Installs a Node Monitoring Tool which restarts the server when a change is made
 
 <br><br>
 # Updating Package Versions
