@@ -16,12 +16,11 @@
 # Creating a Node Application
 | Command | Action |
 |---------|--------|
-|`npm -v` | Check version of npm, make sure same for all collaborators |
-|`node -v` | Check version of Node |
-|`sudo npm i -g npm@5.5.1` | Install a specific version of Node if required (i = install, -g = global) |
+|`npm -v` and `node -v` | Check versions of npm/node, make sure same for all collaborators |
 |`mkdir APP-NAME` | make the directory |
 |`touch .gitignore` | Add gitignore file, populate file |
 |`npm init` OR `npm init --yes`| Creates Package.json file, add name/version/details or skip with second command|
+|`npm i PACKAGENAME | Install Packages, common ones include express, joi
 
 <br><br>
 # Installing Packages and Dependencies
