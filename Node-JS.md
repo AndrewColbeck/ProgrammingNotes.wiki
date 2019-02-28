@@ -20,7 +20,8 @@
 |`mkdir APP-NAME` | make the directory |
 |`touch .gitignore` | Add gitignore file, populate file |
 |`npm init` OR `npm init --yes`| Creates Package.json file, add name/version/details or skip with second command|
-|`npm i PACKAGENAME | Install Packages, common ones include express, joi
+|`npm i PACKAGENAME` | Install Packages, common ones include express, joi
+|$`nodemon` | Start Node Monitor
 
 <br><br>
 # Installing Packages and Dependencies
