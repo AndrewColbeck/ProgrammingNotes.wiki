@@ -9,6 +9,8 @@ Run the App | Change directory into app folder, and type `npm start`
 |Action|Command
 |:-------|:--------|
 Install Redux | `sudo npm install --save react-redux redux`
-Make the Actions Folder | `sudo mkdir src/actions`
-Make an Action | `sudo touch src/actions/startAction.js`
-Create a Reducer | `sudo mkdir src/reducers touch src/reducers/rotateReducer.js`
+Make the Actions Folder | `mkdir src/actions`
+Make an Action | `touch src/actions/startAction.js`
+Create a Reducer | `mkdir src/reducers touch src/reducers/rotateReducer.js`
+Create a Store | `touch src/store.js`
+Fix path / directory errors | `echo "NODE_PATH=./src" > .env`
