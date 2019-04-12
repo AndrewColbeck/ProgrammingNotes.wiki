@@ -20,4 +20,5 @@ Fix path / directory errors | `echo "NODE_PATH=./src" > .env`
 # Troubleshooting
 | Type of Error| Fix
 |:-------|:--------|
-node-pre-gyp ERR! | Re-install NPM with `npm install`, and also update node-gyp to latest version `sudo npm explore npm -g -- npm install node-gyp@latest`
+EACCES permissions errors (node-pre-gyp ERR!) | Follow instructions [here](https://docs.npmjs.com/resolving-eacces-permissions-errors-when-installing-packages-globally) to reset permissions for Node Packages
+
