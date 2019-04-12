@@ -1,7 +1,8 @@
 |Action|Command
 |:-------|:--------|
-| Update create-react-app module | `sudo npm explore npm -g -- npm install create-react-app@latest
+| Update create-react-app module | `sudo npm explore npm -g -- npm install create-react-app@latest`
 Create new Project |`npx create-react-app APP-NAME`
+Instal REACT DOM | `npm i react react-dom --save-dev`
 Install npm package and save in app | `npm install --save PACKAGE-NAME`
 Run the App | Change directory into app folder, and type `npm start`
 
