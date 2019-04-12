@@ -20,5 +20,5 @@ Fix path / directory errors | `echo "NODE_PATH=./src" > .env`
 # Troubleshooting
 | Type of Error| Fix
 |:-------|:--------|
-EACCES permissions errors (node-pre-gyp ERR!) | Follow instructions [here](https://docs.npmjs.com/resolving-eacces-permissions-errors-when-installing-packages-globally) to reset permissions for Node Packages
+SUDO permissions errors (node-pre-gyp ERR!) | Follow instructions [here](https://timonweb.com/posts/install-npm-packages-without-sudo/) to reset permissions for Node Package directories
 
