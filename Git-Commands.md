@@ -35,6 +35,7 @@ Command | Description|
 ## Working with branches
 Command | Description|
 |:-------|:-----------|
+`git checkout -b <branch_name>` | Create a new branch and checkout
 `git branch`|Show all branches (highlighting the current branch working on)
 `git checkout` *branchname* | Switches to a different branch
 `git log`|Show commit history for this branch
