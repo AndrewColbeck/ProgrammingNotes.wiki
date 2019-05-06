@@ -1,3 +1,10 @@
+## Pull latest changes in master
+Command | Description|
+|:-------|:-----------|
+`git checkout <mybranch>` | If not already in your branch, checkout
+`git fetch origin` | gets you up to date with origin
+`git merge origin/master` | merge changes stored in master branch with this
+
 ## Adding an existing project to a Github Repo
 Command | Description|
 |:-------|:-----------|
