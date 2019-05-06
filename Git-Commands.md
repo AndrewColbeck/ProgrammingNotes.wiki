@@ -1,4 +1,4 @@
-## Pull latest changes in master
+## Pull latest changes into current branch from master
 Command | Description|
 |:-------|:-----------|
 `git checkout <mybranch>` | If not already in your branch, checkout
