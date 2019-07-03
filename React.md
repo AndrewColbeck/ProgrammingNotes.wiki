@@ -8,14 +8,30 @@ Run the App | Change directory into app folder, and type `npm start`
 
 
 # Redux
+## First time setup
 |Action|Command
 |:-------|:--------|
 Install Redux | `sudo npm install --save react-redux redux`
 Make the Actions Folder | `mkdir src/actions`
 Make an Action | `touch src/actions/startAction.js`
 Create a Reducer | `mkdir src/reducers touch src/reducers/rotateReducer.js`
+Add to All Reducers file | Search for a Reducers combiner file, and make sure you've added the reducer
 Create a Store | `touch src/store.js`
 Fix path / directory errors | `echo "NODE_PATH=./src" > .env`
+
+## Adding a new action
+|Action|Command
+|:-------|:--------|
+In Actions:
+Add an Action export
+Add an export function
+
+In Reducer:
+Import action
+add switch case for action
+
+
+
 
 # Troubleshooting
 | Type of Error| Fix
